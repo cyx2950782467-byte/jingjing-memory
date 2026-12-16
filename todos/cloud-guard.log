@@ -1,0 +1,11 @@
+2026-11-21T08:30:35+08:00 / probe=closed(32234) / no-token, skip-poweroff / alert=no (treated stopped)
+2026-11-21T08:50:30+08:00 / probe=open(32234) / no-token, skip-poweroff / alert=no
+2026-11-21T09:10:31+08:00 / probe=closed(32234) / no-token, skip-poweroff / alert=no
+2026-11-21T09:30:30+08:00 / probe=open(32234) / no-token, skip-poweroff / alert=no
+2026-11-21T09:31:09+08:00 / probe=open(32234) / poweroff=fail(no autodl-token, no autodl-instance.json) / alert=sent
+2026-11-21T09:50:30+08:00 / probe=open(32234) / poweroff=fail(no token/uuid) / alert=no(within 60min)
+2026-11-21T09:53:08+08:00 / probe=closed(ConnectionRefused via banner-check) / 已关机（陈截图确认控制台三台均『已关机』） / alert=no
+2026-11-21T10:10:30+08:00 / probe=stopped / alert=no
+2026-11-21T10:30:30+08:00 / probe=stopped / alert=no
+2026-11-21T10:50:30+08:00 / probe=stopped / alert=no
+2026-11-21T11:10:33+08:00 / probe=stopped-by-ssh / alert=no
